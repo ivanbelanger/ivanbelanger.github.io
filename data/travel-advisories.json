@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
-  "fetchedAt": "2026-12-03T07:05:02+00:00",
-  "generatedAt": "2026-12-02 15:40:16",
+  "fetchedAt": "2026-12-04T07:51:29+00:00",
+  "generatedAt": "2026-12-03 15:40:15",
   "recordCount": 230,
   "countries": [
     {
@@ -342,9 +342,9 @@
       "advisoryText": "Exercise a high degree of caution (with regional advisories)",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1793797082,
-        "date": "2026-11-04 07:58:02",
-        "asp": "2026-11-04T07:58:02.8671464-05:00"
+        "timestamp": 1796314041,
+        "date": "2026-12-03 11:07:21",
+        "asp": "2026-12-03T11:07:21.7245488-05:00"
       },
       "hasRegionalAdvisory": true,
       "urlSlug": "belize",
@@ -357,9 +357,9 @@
       "advisoryText": "Exercise a high degree of caution (with regional advisories)",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1796155603,
-        "date": "2026-12-01 15:06:43",
-        "asp": "2026-12-01T15:06:43.310000-05:00"
+        "timestamp": 1796312810,
+        "date": "2026-12-03 10:46:50",
+        "asp": "2026-12-03T10:46:50.255677-05:00"
       },
       "hasRegionalAdvisory": true,
       "urlSlug": "benin",
@@ -477,9 +477,9 @@
       "advisoryText": "Exercise normal security precautions",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1794604217,
-        "date": "2026-11-13 16:10:17",
-        "asp": "2026-11-13T16:10:17.9364591-05:00"
+        "timestamp": 1796314686,
+        "date": "2026-12-03 11:18:06",
+        "asp": "2026-12-03T11:18:06.0518297-05:00"
       },
       "hasRegionalAdvisory": false,
       "urlSlug": "british-virgin-islands",
@@ -1077,9 +1077,9 @@
       "advisoryText": "Exercise a high degree of caution",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1796225750,
-        "date": "2026-12-02 10:35:50",
-        "asp": "2026-12-02T10:35:50.0659775-05:00"
+        "timestamp": 1796326420,
+        "date": "2026-12-03 14:33:40",
+        "asp": "2026-12-03T14:33:40.205875-05:00"
       },
       "hasRegionalAdvisory": false,
       "urlSlug": "france",
@@ -1257,9 +1257,9 @@
       "advisoryText": "Exercise normal security precautions",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1796120317,
-        "date": "2026-12-01 05:18:37",
-        "asp": "2026-12-01T05:18:37.3756973-05:00"
+        "timestamp": 1796319042,
+        "date": "2026-12-03 12:30:42",
+        "asp": "2026-12-03T12:30:42.2679329-05:00"
       },
       "hasRegionalAdvisory": false,
       "urlSlug": "guadeloupe",
@@ -1317,9 +1317,9 @@
       "advisoryText": "Exercise a high degree of caution (with regional advisories)",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1796063985,
-        "date": "2026-11-30 13:39:45",
-        "asp": "2026-11-30T13:39:45.840000-05:00"
+        "timestamp": 1796329430,
+        "date": "2026-12-03 15:23:50",
+        "asp": "2026-12-03T15:23:50.3163931-05:00"
       },
       "hasRegionalAdvisory": true,
       "urlSlug": "guinea-bissau",
@@ -1977,9 +1977,9 @@
       "advisoryText": "Exercise a high degree of caution (with regional advisories)",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1796230967,
-        "date": "2026-12-02 12:02:47",
-        "asp": "2026-12-02T12:02:47.2292862-05:00"
+        "timestamp": 1796325480,
+        "date": "2026-12-03 14:18:00",
+        "asp": "2026-12-03T14:18:00.4477764-05:00"
       },
       "hasRegionalAdvisory": true,
       "urlSlug": "mexico",
@@ -2757,9 +2757,9 @@
       "advisoryText": "Exercise normal security precautions (with regional advisories)",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1796124085,
-        "date": "2026-12-01 06:21:25",
-        "asp": "2026-12-01T06:21:25.904165-05:00"
+        "timestamp": 1796306702,
+        "date": "2026-12-03 09:05:02",
+        "asp": "2026-12-03T09:05:02.6319835-05:00"
       },
       "hasRegionalAdvisory": true,
       "urlSlug": "serbia",
@@ -3087,9 +3087,9 @@
       "advisoryText": "Exercise a high degree of caution (with regional advisories)",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1791923441,
-        "date": "2026-10-13 16:30:41",
-        "asp": "2026-10-13T16:30:41.7863727-04:00"
+        "timestamp": 1796297738,
+        "date": "2026-12-03 06:35:38",
+        "asp": "2026-12-03T06:35:38.6090206-05:00"
       },
       "hasRegionalAdvisory": true,
       "urlSlug": "thailand",
@@ -3327,9 +3327,9 @@
       "advisoryText": "Exercise normal security precautions (with regional advisories)",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1791919739,
-        "date": "2026-10-13 15:28:59",
-        "asp": "2026-10-13T15:28:59.3621324-04:00"
+        "timestamp": 1796306640,
+        "date": "2026-12-03 09:04:00",
+        "asp": "2026-12-03T09:04:00.5076638-05:00"
       },
       "hasRegionalAdvisory": true,
       "urlSlug": "uruguay",
