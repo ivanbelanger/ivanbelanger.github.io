@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
-  "fetchedAt": "2026-12-04T07:51:29+00:00",
-  "generatedAt": "2026-12-03 15:40:15",
+  "fetchedAt": "2026-12-04T20:44:22+00:00",
+  "generatedAt": "2026-12-04 10:20:24",
   "recordCount": 230,
   "countries": [
     {
@@ -1362,9 +1362,9 @@
       "advisoryText": "Exercise a high degree of caution (with regional advisories)",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1792768419,
-        "date": "2026-10-23 11:13:39",
-        "asp": "2026-10-23T11:13:39.530127-04:00"
+        "timestamp": 1796396772,
+        "date": "2026-12-04 10:06:12",
+        "asp": "2026-12-04T10:06:12.7884001-05:00"
       },
       "hasRegionalAdvisory": true,
       "urlSlug": "honduras",
@@ -2352,9 +2352,9 @@
       "advisoryText": "Exercise a high degree of caution (with regional advisories)",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1796155603,
-        "date": "2026-12-01 15:06:43",
-        "asp": "2026-12-01T15:06:43.310000-05:00"
+        "timestamp": 1796384296,
+        "date": "2026-12-04 06:38:16",
+        "asp": "2026-12-04T06:38:16.5287476-05:00"
       },
       "hasRegionalAdvisory": true,
       "urlSlug": "pakistan",
