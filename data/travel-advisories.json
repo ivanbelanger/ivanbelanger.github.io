@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
-  "fetchedAt": "2026-12-04T20:44:22+00:00",
-  "generatedAt": "2026-12-04 10:20:24",
+  "fetchedAt": "2026-12-05T07:38:10+00:00",
+  "generatedAt": "2026-12-04 16:40:19",
   "recordCount": 230,
   "countries": [
     {
@@ -1437,9 +1437,9 @@
       "advisoryText": "Exercise a high degree of caution (with regional advisories)",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1796156081,
-        "date": "2026-12-01 15:14:41",
-        "asp": "2026-12-01T15:14:41.760000-05:00"
+        "timestamp": 1796420007,
+        "date": "2026-12-04 16:33:27",
+        "asp": "2026-12-04T16:33:27.905888-05:00"
       },
       "hasRegionalAdvisory": true,
       "urlSlug": "indonesia",
@@ -2217,9 +2217,9 @@
       "advisoryText": "Exercise a high degree of caution",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1795445044,
-        "date": "2026-11-23 09:44:04",
-        "asp": "2026-11-23T09:44:04.6119756-05:00"
+        "timestamp": 1796417677,
+        "date": "2026-12-04 15:54:37",
+        "asp": "2026-12-04T15:54:37.3729177-05:00"
       },
       "hasRegionalAdvisory": false,
       "urlSlug": "nicaragua",
