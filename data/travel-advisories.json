@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
-  "fetchedAt": "2026-12-06T07:25:02+00:00",
-  "generatedAt": "2026-12-05 18:00:22",
+  "fetchedAt": "2026-12-06T20:25:42+00:00",
+  "generatedAt": "2026-12-06 13:40:18",
   "recordCount": 230,
   "countries": [
     {
@@ -2727,9 +2727,9 @@
       "advisoryText": "Avoid non-essential travel (with regional advisories)",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1796125891,
-        "date": "2026-12-01 06:51:31",
-        "asp": "2026-12-01T06:51:31.5068599-05:00"
+        "timestamp": 1796581603,
+        "date": "2026-12-06 13:26:43",
+        "asp": "2026-12-06T13:26:43.7283994-05:00"
       },
       "hasRegionalAdvisory": true,
       "urlSlug": "saudi-arabia",
@@ -2952,9 +2952,9 @@
       "advisoryText": "Exercise a high degree of caution",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1793630569,
-        "date": "2026-11-02 09:42:49",
-        "asp": "2026-11-02T09:42:49.720000-05:00"
+        "timestamp": 1796574461,
+        "date": "2026-12-06 11:27:41",
+        "asp": "2026-12-06T11:27:41.871349-05:00"
       },
       "hasRegionalAdvisory": false,
       "urlSlug": "sri-lanka",
