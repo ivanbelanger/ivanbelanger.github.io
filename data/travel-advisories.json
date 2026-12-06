@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
-  "fetchedAt": "2026-12-05T20:23:42+00:00",
-  "generatedAt": "2026-12-04 16:40:19",
+  "fetchedAt": "2026-12-06T07:25:02+00:00",
+  "generatedAt": "2026-12-05 18:00:22",
   "recordCount": 230,
   "countries": [
     {
@@ -1287,9 +1287,9 @@
       "advisoryText": "Exercise a high degree of caution (with regional advisories)",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1794766852,
-        "date": "2026-11-15 13:20:52",
-        "asp": "2026-11-15T13:20:52.1652438-05:00"
+        "timestamp": 1796511347,
+        "date": "2026-12-05 17:55:47",
+        "asp": "2026-12-05T17:55:47.8217157-05:00"
       },
       "hasRegionalAdvisory": true,
       "urlSlug": "guatemala",
