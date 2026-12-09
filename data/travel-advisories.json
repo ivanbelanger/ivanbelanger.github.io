@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
-  "fetchedAt": "2026-12-08T18:12:55+00:00",
-  "generatedAt": "2026-12-08 11:40:35",
+  "fetchedAt": "2026-12-09T03:43:18+00:00",
+  "generatedAt": "2026-12-08 15:00:16",
   "recordCount": 230,
   "countries": [
     {
@@ -1977,9 +1977,9 @@
       "advisoryText": "Exercise a high degree of caution (with regional advisories)",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1796325480,
-        "date": "2026-12-03 14:18:00",
-        "asp": "2026-12-03T14:18:00.4477764-05:00"
+        "timestamp": 1796753370,
+        "date": "2026-12-08 13:09:30",
+        "asp": "2026-12-08T13:09:30.6409255-05:00"
       },
       "hasRegionalAdvisory": true,
       "urlSlug": "mexico",
@@ -2247,9 +2247,9 @@
       "advisoryText": "Avoid non-essential travel (with regional advisories)",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1796731642,
-        "date": "2026-12-08 07:07:22",
-        "asp": "2026-12-08T07:07:22.5502265-05:00"
+        "timestamp": 1796759032,
+        "date": "2026-12-08 14:43:52",
+        "asp": "2026-12-08T14:43:52.440000-05:00"
       },
       "hasRegionalAdvisory": true,
       "urlSlug": "nigeria",
