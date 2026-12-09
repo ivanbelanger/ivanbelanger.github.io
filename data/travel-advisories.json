@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
-  "fetchedAt": "2026-12-09T03:43:18+00:00",
-  "generatedAt": "2026-12-08 15:00:16",
+  "fetchedAt": "2026-12-09T20:46:33+00:00",
+  "generatedAt": "2026-12-09 12:40:17",
   "recordCount": 230,
   "countries": [
     {
@@ -687,9 +687,9 @@
       "advisoryText": "Exercise a high degree of caution (with regional advisories)",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1793633565,
-        "date": "2026-11-02 10:32:45",
-        "asp": "2026-11-02T10:32:45.220000-05:00"
+        "timestamp": 1796823436,
+        "date": "2026-12-09 08:37:16",
+        "asp": "2026-12-09T08:37:16.5463386-05:00"
       },
       "hasRegionalAdvisory": true,
       "urlSlug": "colombia",
@@ -1137,9 +1137,9 @@
       "advisoryText": "Exercise a high degree of caution",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1795632429,
-        "date": "2026-11-25 13:47:09",
-        "asp": "2026-11-25T13:47:09.9731905-05:00"
+        "timestamp": 1796831504,
+        "date": "2026-12-09 10:51:44",
+        "asp": "2026-12-09T10:51:44.0771475-05:00"
       },
       "hasRegionalAdvisory": false,
       "urlSlug": "gambia-the",
@@ -1857,9 +1857,9 @@
       "advisoryText": "Exercise a high degree of caution",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1791543539,
-        "date": "2026-10-09 06:58:59",
-        "asp": "2026-10-09T06:58:59.8705771-04:00"
+        "timestamp": 1796818723,
+        "date": "2026-12-09 07:18:43",
+        "asp": "2026-12-09T07:18:43.2435343-05:00"
       },
       "hasRegionalAdvisory": false,
       "urlSlug": "maldives",
@@ -1977,9 +1977,9 @@
       "advisoryText": "Exercise a high degree of caution (with regional advisories)",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1796753370,
-        "date": "2026-12-08 13:09:30",
-        "asp": "2026-12-08T13:09:30.6409255-05:00"
+        "timestamp": 1796832369,
+        "date": "2026-12-09 11:06:09",
+        "asp": "2026-12-09T11:06:09.1010519-05:00"
       },
       "hasRegionalAdvisory": true,
       "urlSlug": "mexico",
@@ -2502,9 +2502,9 @@
       "advisoryText": "Exercise a high degree of caution",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1796122307,
-        "date": "2026-12-01 05:51:47",
-        "asp": "2026-12-01T05:51:47.6536343-05:00"
+        "timestamp": 1796837017,
+        "date": "2026-12-09 12:23:37",
+        "asp": "2026-12-09T12:23:37.5261139-05:00"
       },
       "hasRegionalAdvisory": false,
       "urlSlug": "qatar",
@@ -3177,9 +3177,9 @@
       "advisoryText": "Exercise a high degree of caution (with regional advisories)",
       "dateModified": null,
       "datePublished": {
-        "timestamp": 1795553549,
-        "date": "2026-11-24 15:52:29",
-        "asp": "2026-11-24T15:52:29.2708682-05:00"
+        "timestamp": 1796816605,
+        "date": "2026-12-09 06:43:25",
+        "asp": "2026-12-09T06:43:25.0613507-05:00"
       },
       "hasRegionalAdvisory": true,
       "urlSlug": "tunisia",
